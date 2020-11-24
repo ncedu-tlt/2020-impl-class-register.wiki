@@ -1,5 +1,7 @@
 # Проект: Классный Журнал
 
+![Mindmap](https://github.com/ncedu-tlt/2020-impl-class-register/blob/main/Map.png)
+
 ## Требования к проекту
 
 1. Регистрация/авторизация
