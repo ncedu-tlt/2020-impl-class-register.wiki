@@ -1,0 +1,1 @@
+[Vue presentation](https://github.com/ncedu-tlt/2020-impl-class-register/blob/main/docs/vue-for-students.pdf)
